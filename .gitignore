@@ -216,3 +216,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific ignores
+models/*.npy
+outputs/temp/
+tempCodeRunnerFile.py
+.idea/
+.vscode/
+*.ipynb_checkpoints
